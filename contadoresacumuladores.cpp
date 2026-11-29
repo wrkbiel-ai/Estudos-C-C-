@@ -87,15 +87,16 @@ for (int i = 1; i <=10; i++) {
         int divisores = 0;
         for (int j = 1; j <= n; j++)
         {
-            if (n % i == 0)
+            if (n % j == 0)
             {
                 divisores++;
             }
+        }
             if (divisores == 2)
             {
                 primos++;
             }
-        }
+        
     }
     cout << "A quantidade de numeros primos e: " << primos << endl;
     return 0;
