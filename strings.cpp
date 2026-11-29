@@ -27,9 +27,11 @@ int main(void)
     cout << palavra.size() << endl;
     cout << contador << endl;
 
- */
-    for (int i = palavra.size() - 1; i >= 0; i--)
+     for (int i = palavra.size() - 1; i >= 0; i--)
     {
         cout << palavra[i];
     }
+        */
+       reverse(palavra.begin(), palavra.end());
+       cout << palavra;
 }
