@@ -2,6 +2,7 @@
 using namespace std;
 int main(void)
 {
+    /*
     int numeros[5];
     for (int i = 0; i <= 4; i++)
     {
@@ -12,4 +13,19 @@ int main(void)
     {
         cout << numeros[j];
     }
+        */
+       
+    int numeros[5] = {3, 8, 5, 7, 9};
+
+    for (int i = 0; i < 4; i++) {
+
+        if (numeros[i] > numeros[i + 1]) {
+            swap(numeros[i], numeros[i + 1]);
+        }
+    }
+
+    for (int i = 0; i < 5; i++) {
+        cout << numeros[i] << " ";
+    }
+
 }
