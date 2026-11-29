@@ -91,7 +91,7 @@ void saudacao(string nome, int idade)
 
 int main()
 {
-
+    /*
     int par;
 
     par = ehpar(3);
@@ -127,6 +127,7 @@ int main()
 
         cout << "Seu numero e menor que zero";
     }
+    
     mostrarDadosdb(6);
     mostrarDadoqd(4);
     cout << somar(5, 10) << endl;
@@ -135,5 +136,7 @@ int main()
     cout << calcular(5, 3) << endl;
     cout << calcular(5, 10, 15) << endl;
     cout << calcular(10.00, 2.00) << endl;
+    */
+   saudacao("Gabriel", 18);
     return 0;
 }
