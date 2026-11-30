@@ -36,27 +36,35 @@ int pares = 0;
     int soma = 0;
     int maior = 0;
     int pares = 0;
+    int divisores = 0;
     for (int i = 0; i < 3; i++)
     {
         for (int j = 0; j < 3; j++)
         {
             cin >> matriz[i][j];
             soma += matriz[i][j];
-            //cout << matriz[i][j] << endl;
             if (matriz[i][j] % 2 == 0)
             {
                 pares++;
             }
-            if (i == 1 && j == 1) {
-
+            if (i == 0 && j == 0) {
+                
                 maior = matriz[i][j];
             }
             if (matriz[i][j] > maior) {
                 maior = matriz[i][j];
             }
+            
         }
     }
+    cout << maior << endl;
     cout << soma << endl;
     cout << pares << endl;
-    cout << maior;
+    for (int i = 0; i < 3; i++) {
+        for (int j = 0; j < 3; j++) {
+            cout << matriz[i][j] << endl;
+
+            }
+        }
+    
 }

@@ -32,6 +32,13 @@ int main(void)
         cout << palavra[i];
     }
         */
+       //reverse(palavra.begin(), palavra.end());
+       //cout << palavra;
        reverse(palavra.begin(), palavra.end());
-       cout << palavra;
+       cout << palavra << endl;
+       cout << palavra.size() << endl;
+       for (int i = palavra.size() - 1; i>=0; i--) {
+
+        cout << palavra[i] << endl;
+       }
 }

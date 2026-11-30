@@ -3,6 +3,7 @@
 using namespace std; // Remove a necessida de utilizar std::cout std::cin std::endl
 int main()
 {
+    char op;
     int opcao;
     double num1;
     double num2;
