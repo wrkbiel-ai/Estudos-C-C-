@@ -76,18 +76,26 @@ void solve4()
 }
 void solve5()
 {
-    int *n = new int[4];
-    cin >> *n >> *(n + 1) >> *(n + 2) >> *(n + 3);
-
-    cout << *n << endl;
-    cout << *(n + 1) << endl;
-    cout << *(n + 2) << endl;
-    cout << *(n + 3) << endl;
-    cout << sizeof(n);
-    
-    delete[] n;
 }
-
+void solve6()
+{
+    int aux;
+    cin >> aux;
+    string *users = new string[aux];
+    for (int i = 0; i < aux; i++)
+    {
+        cin >> *(users + i);
+    }
+    cout << "Registered USERS: " << endl;
+    for (int i = 0; i < aux; i++)
+    {
+        cout << *(users + i) << endl;
+    }
+    cout << "MEMORY ADRESS: " << users << endl;
+    cout << "SIZE OF STRING IN BYTES: " << sizeof(users) * aux << endl;
+    cout << "NUMBER OF REGISTERED USER: " << aux;
+    delete[] users;
+}
 int main()
 {
     cin.tie(NULL);
@@ -95,7 +103,7 @@ int main()
     int t = 1;
     while (t--)
     {
-        solve5();
+        solve6();
     }
 
     return 0;
