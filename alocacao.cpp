@@ -1,4 +1,5 @@
 #include <bits/stdc++.h>
+#include <cstdlib>
 using namespace std;
 #define ll long long
 void solve()
@@ -95,6 +96,15 @@ void solve6()
     cout << "SIZE OF STRING IN BYTES: " << sizeof(users) * aux << endl;
     cout << "NUMBER OF REGISTERED USER: " << aux;
     delete[] users;
+}void solve7() {
+    int *n = (int *) malloc(sizeof(int));
+    *n = 50;
+    cout << "POINTER VALUE: " << *n;
+    cout << "MEMORY ADRESS: " << n << endl;
+    cout << "SIZE OF POINTER IN BYTES: " <<  sizeof(n);
+
+    free(n);
+    cout << "MEMORY FREE!" << endl;
 }
 int main()
 {
