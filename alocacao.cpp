@@ -138,7 +138,7 @@ void solve9()
     {
 
         cout << "Falha ao alocar memoria." << endl;
-        //return 1;
+        // return 1;
     }
     for (int i = 0; i < aux; i++)
     {
@@ -149,9 +149,27 @@ void solve9()
     {
         cout << (n + i) << " " << endl;
     }
-    cout << "Memoria alocada com sucesso!" << endl;
+    cout << "Memoria liberada com sucesso!" << endl;
     free(n);
     n = nullptr;
+}
+void solve10()
+{
+    float *notas = (float *)malloc(3 * sizeof(float));
+    float media = 0;
+    float soma = 0;
+    if (notas == nullptr)
+        cout << "Falha ao alocar memoria" << endl;
+    cin >> *notas >> *(notas + 1) >> *(notas + 2);
+    for (int i = 0; i < 3; i++)
+    {
+        soma += *(notas + i);
+    }
+    media = soma / 3;
+    cout << media << endl;
+    free(notas);
+    cout << "Memoria liberada com sucesso!" << endl;
+    notas = nullptr;
 }
 int main()
 {
@@ -160,7 +178,7 @@ int main()
     int t = 1;
     while (t--)
     {
-        solve8();
+        solve10();
     }
 
     return 0;
