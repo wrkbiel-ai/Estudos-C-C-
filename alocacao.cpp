@@ -171,14 +171,36 @@ void solve10()
     cout << "Memoria liberada com sucesso!" << endl;
     notas = nullptr;
 }
+void solve11()
+{
+    int *n = (int *)malloc(sizeof(int));
+    if (n == nullptr)
+        cout << "Falha ao alocar memoria" << endl;
+    *n = 10;
+    cout << n << endl;
+    cout << *n << endl;
+    cout << sizeof(n) << endl;
+
+    free(n);
+    n = nullptr;
+    cout << "Memoria liberada com sucesso!" << endl;
+}
+void solve12()
+{
+    int *n = nullptr;
+    if (n == nullptr)
+        cout << "Falha ao alocar memoria, ponteiro com valor nulo." << endl;
+}
+
 int main()
 {
+
     cin.tie(NULL);
     ios_base::sync_with_stdio(false);
     int t = 1;
     while (t--)
     {
-        solve10();
+        solve12();
     }
 
     return 0;
