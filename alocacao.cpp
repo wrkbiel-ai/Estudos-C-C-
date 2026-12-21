@@ -206,6 +206,46 @@ void solve13()
     free(aux);
     free(ptr);
 }
+void solve14()
+{
+    int *n = (int *)malloc(3 * sizeof(int));
+    if (n == nullptr)
+    {
+        free(n);
+        return;
+    }
+    int aux;
+    cin >> aux;
+    int *aux2 = (int *)realloc(n, aux * sizeof(int));
+    if (aux2 == nullptr)
+    {
+        cout << "Falha ao alocar memoria." << endl;
+        free(n);
+        n = nullptr;
+        return;
+    }
+    else
+    {
+        n = aux2;
+    }
+    for (int i = 0; i < aux; i++)
+    {
+        cin >> *(n + i);
+    }
+    sort(n, n + aux);
+
+    cout << "Numero de espaCos na memoria realocado: " << aux << endl;
+    cout << "Numero do endereC o de memoria: " << n << endl;
+    cout << "Tamanho do ponteiro em bytes: " << aux * sizeof(n) << endl;
+    cout << "Numeros reservados no ponteiro: " << endl;
+    for (int i = 0; i < aux; i++)
+    {
+        cout << *(n + i) << " " << endl;
+    }
+    free(n);
+    n = nullptr;
+    cout << "Memoria liberada com sucesso!" << endl;
+}
 int main()
 {
 
@@ -214,7 +254,7 @@ int main()
     int t = 1;
     while (t--)
     {
-        solve12();
+        solve14();
     }
 
     return 0;
