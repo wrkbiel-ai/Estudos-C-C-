@@ -234,7 +234,7 @@ void solve14()
     }
     sort(n, n + aux);
 
-    cout << "Numero de espacos na memoria realocado: " << aux << endl;
+    cout << "Numero de espaços na memoria realocado: " << aux << endl;
     cout << "Numero do endereco o de memoria: " << n << endl;
     cout << "Tamanho do ponteiro em bytes: " << aux * sizeof(n) << endl;
     cout << "Numeros reservados no ponteiro: " << endl;
@@ -246,6 +246,40 @@ void solve14()
     n = nullptr;
     cout << "Memoria liberada com sucesso!" << endl;
 }
+void solve15()
+{
+    int *ptr = (int *)malloc(3 * sizeof(int));
+    if (ptr == nullptr)
+    {
+        cout << "Falha ao alocar memoria." << endl; 
+        return;
+    }
+    cout << "Digite os 3 numeros do ponteiro: " << endl;
+    for (int i = 0; i < 3; i++)
+    {
+        cin >> *(ptr + i);
+    }
+    int *aux = (int *)realloc(ptr, 5 * sizeof(int));
+    if (aux == nullptr)
+    {
+        cout << "Erro ao realocar memoria" << endl;
+        free(ptr);
+        return;
+    }
+    else
+    {
+        ptr = aux;
+    }
+    cout << "Memoria realocada, digite mais dois numeros: " << endl;
+    cin >> *(ptr + 3) >> *(ptr + 4);
+    for (int i = 0; i < 5; i++)
+    {
+        cout << *(ptr + i) << " ";
+    }
+    free(ptr);
+    ptr = nullptr;
+    cout << "Memoria liberada com sucesso!" << endl;
+}
 int main()
 {
 
@@ -254,7 +288,7 @@ int main()
     int t = 1;
     while (t--)
     {
-        solve14();
+        solve15();
     }
 
     return 0;
