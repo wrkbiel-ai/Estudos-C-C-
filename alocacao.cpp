@@ -191,7 +191,21 @@ void solve12()
     if (n == nullptr)
         cout << "Falha ao alocar memoria, ponteiro com valor nulo." << endl;
 }
-
+void solve13()
+{
+    int *ptr = (int *)malloc(3 * sizeof(int));
+    int *aux = (int *)realloc(ptr, 5 * sizeof(int));
+    if (aux == nullptr)
+    {
+        cout << "Falha ao realocar memoria" << endl;
+    }
+    else
+    {
+        ptr = aux;
+    }
+    free(aux);
+    free(ptr);
+}
 int main()
 {
 
