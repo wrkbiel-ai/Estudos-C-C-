@@ -234,8 +234,8 @@ void solve14()
     }
     sort(n, n + aux);
 
-    cout << "Numero de espaCos na memoria realocado: " << aux << endl;
-    cout << "Numero do endereC o de memoria: " << n << endl;
+    cout << "Numero de espacos na memoria realocado: " << aux << endl;
+    cout << "Numero do endereco o de memoria: " << n << endl;
     cout << "Tamanho do ponteiro em bytes: " << aux * sizeof(n) << endl;
     cout << "Numeros reservados no ponteiro: " << endl;
     for (int i = 0; i < aux; i++)
